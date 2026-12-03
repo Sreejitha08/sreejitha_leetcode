@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1641-count-sorted-vowel-strings](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1641-count-sorted-vowel-strings) |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1927-sum-game](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1927-sum-game) |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1402-reducing-dishes](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1402-reducing-dishes) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1641-count-sorted-vowel-strings](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1641-count-sorted-vowel-strings) |
 | [3693-climbing-stairs-ii](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/3693-climbing-stairs-ii) |
 ## Manacher
 |  |
@@ -524,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [1641-count-sorted-vowel-strings](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1641-count-sorted-vowel-strings) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2928-distribute-candies-among-children-i](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2928-distribute-candies-among-children-i) |
 ## Trie
