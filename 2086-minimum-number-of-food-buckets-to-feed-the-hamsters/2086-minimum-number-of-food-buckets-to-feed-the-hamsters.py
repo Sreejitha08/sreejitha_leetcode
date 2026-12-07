@@ -17,7 +17,7 @@ class Solution:
                 c += 1
                 i += 1
             elif i > 0 and h[i-1] == '.':
-                h[i-1] = 'B'
+                #h[i-1] = 'B'
                 c += 1
                 i += 1
             else:
