@@ -7,17 +7,16 @@ class Solution:
         c = 0
         i = 0
         while i < n:
-            if h[i] == '.' or h[i]=='B':
+            if h[i] == '.' or h[i]=='*':
                 i += 1
                 continue
-            if i > 0 and h[i-1] == 'B':
+            if i > 0 and h[i-1] == '*':
                 i += 1
             elif i+1 < n and h[i+1] == '.':
-                h[i+1] = 'B'
+                h[i+1] = '*'
                 c += 1
                 i += 1
             elif i > 0 and h[i-1] == '.':
-                #h[i-1] = 'B'
                 c += 1
                 i += 1
             else:
