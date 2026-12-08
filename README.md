@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2256-minimum-average-difference](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2256-minimum-average-difference) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1854-maximum-population-year](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1854-maximum-population-year) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2256-minimum-average-difference](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/3904-smallest-stable-index-ii) |
