@@ -319,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1401-circle-and-rectangle-overlapping](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1641-count-sorted-vowel-strings](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1641-count-sorted-vowel-strings) |
+| [1753-maximum-score-from-removing-stones](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1927-sum-game](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1927-sum-game) |
@@ -403,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1402-reducing-dishes](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1402-reducing-dishes) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1710-maximum-units-on-a-truck](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1710-maximum-units-on-a-truck) |
+| [1753-maximum-score-from-removing-stones](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1927-sum-game](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1927-sum-game) |
@@ -569,6 +571,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
+| [1753-maximum-score-from-removing-stones](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1753-maximum-score-from-removing-stones) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2182-construct-string-with-repeat-limit) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Bracket Sequences
