@@ -329,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0836-rectangle-overlap) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1254-number-of-closed-islands) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -480,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0268-missing-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0461-hamming-distance](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1310-xor-queries-of-a-subarray) |
 | [1386-cinema-seat-allocation](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Sreejitha08/sreejitha_leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
